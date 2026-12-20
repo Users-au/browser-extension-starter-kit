@@ -1,0 +1,10 @@
+{
+  "name": "usersau-browser-extension-starter",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node --env-file-if-exists=.env build.mjs",
+    "test": "node --test"
+  }
+}
